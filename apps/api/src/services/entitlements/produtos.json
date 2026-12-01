@@ -1,0 +1,542 @@
+{
+  "_leia_isto": "Tabela única de produtos do anticaos. Só é produto o que está aqui. Toda lista de produto do hub nasce desta tabela: não escreva lista de Kit à mão em lugar nenhum (o teste 974 derruba). Campos: codigo (o que vai no banco), nome (o que o aluno vê), familia (kit|diagnostico|combo|mentoria|complementar|assinatura|externo), entrega (app|fora), a_venda (a INTENÇÃO: deve estar à venda; quem diz a verdade é a Maisfy, conferida pela 978), gratuito, esteira (posição 1..7 ou null), licenca_de_canvas, enderecos (slugs de canvas além do código), abre_canvas (tem canvas que o aluno abre), apelidos_do_cracha (os apelidos que a tranca do crachá aceita, sempre um subconjunto de enderecos), nomes_na_maisfy (exatamente como o produto se chama lá).",
+  "_fonte": "Planilha Mestre + catálogo ativo da Maisfy lido em 30/11/2026, conferido pelo auditor.",
+  "_versao": "977.1",
+  "produtos": [
+    {
+      "codigo": "p0",
+      "nome": "Kit Antidemissão",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 1,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p0-alinhamento-chefe"
+      ],
+      "nomes_na_maisfy": [
+        "Kit Antidemissão"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p1",
+      "nome": "Kit do Gestor sem Crachá",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 2,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p1-gestor-sem-cracha"
+      ],
+      "nomes_na_maisfy": [
+        "Kit do Gestor sem Crachá"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p2",
+      "nome": "Kit de Ferramentas de IA no Trabalho",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 3,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p2-ferramentas-ia"
+      ],
+      "nomes_na_maisfy": [
+        "Kit de Ferramentas de IA no Trabalho"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p3",
+      "nome": "Kit do Domingo Sem Segunda",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 4,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p3-domingo-sem-segunda"
+      ],
+      "nomes_na_maisfy": [
+        "Kit do Domingo Sem Segunda"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p4",
+      "nome": "Kit da Acabativa de Bolso",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 5,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p4-acabativa-bolso"
+      ],
+      "nomes_na_maisfy": [
+        "Kit da Acabativa de Bolso"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p5",
+      "nome": "Kit Delegar sem Retrabalho",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 6,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p5-delegar-sem-retrabalho"
+      ],
+      "nomes_na_maisfy": [
+        "Kit Delegar sem Retrabalho"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p10",
+      "nome": "Kit do Profissional Indispensável",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": 7,
+      "licenca_de_canvas": true,
+      "enderecos": [
+        "p10-profissional-indispensavel",
+        "profissional-indispensavel"
+      ],
+      "nomes_na_maisfy": [
+        "Kit do Profissional Indispensável"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": [
+        "profissional-indispensavel"
+      ]
+    },
+    {
+      "codigo": "p6",
+      "nome": "Kit para Feedbacks Difíceis",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "p6-feedbacks-dificeis"
+      ],
+      "nomes_na_maisfy": [],
+      "nota": "checkout desligado pelo André em 30/11",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p7",
+      "nome": "Kit da Apresentação Sem Trava",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "p7-apresentacao-sem-trava"
+      ],
+      "nomes_na_maisfy": [],
+      "nota": "checkout desligado pelo André em 30/11",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p8",
+      "nome": "Kit da Inteligência Emocional",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "p8-inteligencia-emocional"
+      ],
+      "nomes_na_maisfy": [],
+      "nota": "checkout desligado pelo André em 30/11",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "p9",
+      "nome": "Kit Sobrevivência na Era do Caos",
+      "familia": "kit",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "p9-sobrevivencia-caos"
+      ],
+      "nomes_na_maisfy": [],
+      "nota": "checkout desligado pelo André em 30/11",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "wifi",
+      "nome": "Mapa Wi-Fi Humano",
+      "familia": "diagnostico",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "mapa-wifi"
+      ],
+      "nomes_na_maisfy": [
+        "Mapa Wi-Fi Humano"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": [
+        "mapa-wifi"
+      ]
+    },
+    {
+      "codigo": "vilao-chefe",
+      "nome": "O Vilão da Relação com o Chefe",
+      "familia": "diagnostico",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [
+        "area-de-cobertura",
+        "area-cobertura"
+      ],
+      "nomes_na_maisfy": [
+        "O Vilão da Relação com o Chefe"
+      ],
+      "nota": "",
+      "abre_canvas": true,
+      "apelidos_do_cracha": [
+        "area-de-cobertura",
+        "area-cobertura"
+      ]
+    },
+    {
+      "codigo": "termometro",
+      "nome": "Termômetro do Caos",
+      "familia": "diagnostico",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": true,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [],
+      "nota": "grátis: todo aluno logado tem, sem registro de direito",
+      "abre_canvas": true,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "combo",
+      "nome": "Combo da Carreira Blindada",
+      "familia": "combo",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Combo da Carreira Blindada",
+        "Combo Anti-Caos Pro",
+        "Combo anticaos Pro"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "mentoria",
+      "nome": "Leadership OS",
+      "familia": "mentoria",
+      "entrega": "app",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Leadership OS"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "relatorio-sexta",
+      "nome": "Relatório de Sexta pro Chefe feito com IA",
+      "familia": "complementar",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Relatório de Sexta pro Chefe feito com IA"
+      ],
+      "nota": "ainda NÃO cadastrado na Maisfy (pendência do André)",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "frases-chefe",
+      "nome": "Frases Prontas pra Falar com o Chefe",
+      "familia": "complementar",
+      "entrega": "app",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Frases Prontas pra Falar com o Chefe"
+      ],
+      "nota": "ainda NÃO cadastrado na Maisfy (pendência do André)",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "ai-sub",
+      "nome": "Assinatura Mentor IA Anti-Caos",
+      "familia": "assinatura",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Assinatura Mentor IA Anti-Caos"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "tchau-caos",
+      "nome": "APP Tchau Caos",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": false,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [],
+      "nota": "app externo, não vendido pela Maisfy hoje",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "lider-indispensavel-pdf",
+      "nome": "Kit do Líder Indispensável",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Kit do Líder Indispensável"
+      ],
+      "nota": "nome antigo do Kit do Profissional Indispensável; checkout ativo, entrega por fora",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "ladroes-foco",
+      "nome": "Ladrões do Foco",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Ladrões do Foco"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "ladroes-energia",
+      "nome": "Ladrões da Energia",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Ladrões da Energia"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "ladroes-execucao",
+      "nome": "Ladrões da Execução",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Ladrões da Execução"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "ladroes-tempo",
+      "nome": "Ladrões do Tempo",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Ladrões do Tempo"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "fim-de-semana",
+      "nome": "5 Técnicas para Curtir o Fim de Semana Sem Ficar Pensando no Trabalho",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "🟢 5 Técnicas para Curtir o Fim de Semana Sem Ficar Pensando no Trabalho"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "comandos-ia",
+      "nome": "30 Comandos Prontos de IA para Entregar Mais em Menos Tempo",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "🟢 30 Comandos Prontos de IA para Entregar Mais em Menos Tempo"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "templates-delegar",
+      "nome": "5 Templates Prontos para Delegar Tarefas Sem Retrabalho",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "🟢 5 Templates Prontos para Delegar Tarefas Sem Retrabalho"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "acervo-prompts",
+      "nome": "Acervo de Prompts de I.A.",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "Acervo de Prompts de I.A. — Dobre sua entrega sem dobrar sua carga"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    },
+    {
+      "codigo": "scripts-conversas",
+      "nome": "6 Scripts de Conversas Difíceis",
+      "familia": "externo",
+      "entrega": "fora",
+      "a_venda": true,
+      "gratuito": false,
+      "esteira": null,
+      "licenca_de_canvas": false,
+      "enderecos": [],
+      "nomes_na_maisfy": [
+        "6 Scripts de Conversas Difíceis — Fale o que precisa sem travar"
+      ],
+      "nota": "",
+      "abre_canvas": false,
+      "apelidos_do_cracha": []
+    }
+  ]
+}
